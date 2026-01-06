@@ -1,0 +1,11 @@
+# 核心依赖
+aiofiles>=23.2.0
+pyyaml>=6.0
+loguru>=0.7.0
+
+# 可选依赖（如果需要）
+# pydantic>=2.0.0  # 如果需要数据验证
+# typing-extensions>=4.8.0  # Python < 3.8需要
+
+# 注意: asyncio 和 pathlib 是Python标准库，无需安装
+

@@ -1,0 +1,35 @@
+# PDF处理配置
+gpu:
+  # GPU设备列表，可以是GPU ID或设备路径
+  devices:
+    - "cuda:0"
+    - "cuda:1"
+  # 每个GPU的最大并发任务数
+  max_concurrent_tasks: 2
+
+# 输入输出路径
+paths:
+  input_dir: "./input_pdfs"
+  output_dir: "./output_markdowns"
+  temp_dir: "./temp"
+
+# MinerU配置
+mineru:
+  # MinerU模型路径或配置
+  model_path: null  # 如果为null，使用默认配置
+  # 其他MinerU参数
+  batch_size: 1
+  timeout: 3600  # 单个PDF处理超时时间（秒）
+
+# 后处理配置
+post_processing:
+  enabled: true
+  # 后处理函数模块路径（用户自定义）
+  module_path: "post_processing.custom_processor"
+  function_name: "process_markdown"
+
+# 日志配置
+logging:
+  level: "INFO"
+  log_file: "./logs/processor.log"
+
