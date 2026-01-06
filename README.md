@@ -1,4 +1,4 @@
-# PDF批量处理系统
+# PDF_Processer_Framework_For_LLM
 
 一个基于异步框架的大规模PDF处理系统，使用MinerU将PDF转换为Markdown格式，支持多GPU并行处理和自定义后处理。
 
@@ -9,7 +9,6 @@
 - ✅ **生产者-消费者模式**: 自动任务队列管理，高效资源利用
 - ✅ **MinerU集成**: 使用MinerU进行PDF到Markdown的转换
 - ✅ **自定义后处理**: 模板化的后处理系统，支持用户自定义处理逻辑
-- ✅ **灵活配置**: YAML配置文件，易于调整参数
 
 ## 项目结构
 
@@ -230,7 +229,4 @@ asyncio.run(custom_process())
 
 日志文件保存在 `logs/processor.log`（如果配置了日志文件路径）。
 
-## 许可证
-
-MIT License
 
